@@ -6,6 +6,8 @@ import { skillGroups } from '../data/skills';
 import { certifications } from '../data/certifications';
 import Section from './Section.astro';
 import ProjectCard from './ProjectCard.astro';
+import SoldProductCard from './SoldProductCard.astro';
+import { soldProducts } from '../data/soldProducts';
 import Timeline from './Timeline.astro';
 import Badge from './Badge.astro';
 import TechChip from './TechChip.astro';
@@ -22,7 +24,7 @@ const copy = getCopy(locale);
 const localizedCertifications = localizeCertifications(locale, certifications);
 const localizedSkills = localizeSkills(locale, skillGroups);
 const text = english ? {
-	projectsSubtitle: 'A selection of recent work with demo links.',
+	projectsSubtitle: 'Selected web applications, SaaS products and publicly available code.',
 	seeAllProjects: 'See all projects',
 	experienceSubtitle: 'A chronological timeline of roles and responsibilities.',
 	experienceDetail: 'Details',
@@ -39,7 +41,7 @@ const text = english ? {
 	form: 'Form',
 	location: 'Location',
 } : {
-	projectsSubtitle: 'Selección de trabajos recientes con enlaces a demo.',
+	projectsSubtitle: 'Aplicaciones web, productos SaaS y código público seleccionado.',
 	seeAllProjects: 'Ver todos',
 	experienceSubtitle: 'Línea de tiempo cronológica de roles y responsabilidades.',
 	experienceDetail: 'Detalle',
@@ -65,15 +67,19 @@ const text = english ? {
 			<h1 class="title">{SITE.name}</h1>
 			<p class="lead muted"><strong>{copy.home.role}.</strong> {copy.home.intro}</p>
 			<p class="availability muted">{copy.home.availability}</p>
-			<div class="cta"><a class="button" href={equivalentUrl('projects', locale)}>{copy.nav.projects}</a><a class="button secondary" href={equivalentUrl('contact', locale)}>{copy.nav.contact}</a></div>
+			<div class="cta"><a class="button" href={english ? "/Franco-Treboux-CV-EN.pdf" : "/Franco-Treboux-CV-ES.pdf"} download>{english ? "Download CV" : "Descargar CV"}</a><a class="button secondary" href={equivalentUrl('projects', locale)}>{copy.nav.projects}</a><a class="button secondary" href={equivalentUrl('contact', locale)}>{copy.nav.contact}</a></div>
 			<div class="meta muted"><a href={SITE.social.linkedin} target="_blank" rel="noreferrer">{copy.home.linkedin}</a><span aria-hidden="true">·</span><a href={SITE.social.github} target="_blank" rel="noreferrer"><BrandIcon icon={siGithub} />GitHub</a><span aria-hidden="true">·</span><a href={`mailto:${SITE.email}`}>{SITE.email}</a></div>
 		</div>
 		<div class="media" data-reveal><div class="avatar" aria-hidden="true"><img src="/yopi.webp" alt="avatar" class="img-avatar" /></div></div>
 	</div>
 </section>
 
+<Section title={english ? 'Commercial software delivered' : 'Software comercial entregado'} subtitle={english ? 'A business management application delivered to a retailer.' : 'Aplicación de gestión entregada a un comercio.'} id="producto-comercial">
+	{soldProducts.map((product) => <SoldProductCard product={product} locale={locale} />)}
+</Section>
+
 <Section title={copy.nav.projects} subtitle={text.projectsSubtitle} id="proyectos">
-	<div class="grid projects">{projects.slice(0, 2).map((project) => <ProjectCard project={project} locale={locale} />)}</div>
+	<div class="grid projects">{projects.slice(0, 4).map((project) => <ProjectCard project={project} locale={locale} />)}</div>
 	<div class="more"><a class="button secondary" href={equivalentUrl('projects', locale)}>{text.seeAllProjects}</a></div>
 </Section>
 
