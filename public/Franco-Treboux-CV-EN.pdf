@@ -1,0 +1,168 @@
+%PDF-1.3
+%AAAA ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+>>
+endobj
+6 0 obj
+<<
+/Author (Franco Treboux) /CreationDate (D:20261222074610-03'00') /Creator (anonymous) /Keywords () /ModDate (D:20261222074610-03'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Franco Treboux - Full Stack Developer) /Trapped /False
+>>
+endobj
+7 0 obj
+<<
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
+>>
+endobj
+8 0 obj
+<<
+/Length 4802
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.08 .11 .15 rg
+BT /F2 22 Tf 26.4 TL ET
+BT 1 0 0 1 42 796.8898 Tm (Franco Treboux) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 774.8898 Tm (Full Stack Developer | React, Next.js, TypeScript, Node.js) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 754.8898 Tm (Entre R\355os, Argentina | Open to remote roles | francotreboux@gmail.com) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 741.8898 Tm (Portfolio: francotreboux.vercel.app/en/ | GitHub: github.com/francot77) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 728.8898 Tm (LinkedIn: linkedin.com/in/franco-treboux/) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 707.8898 Tm (PROFESSIONAL SUMMARY) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 685.8898 Tm (Full Stack Developer with experience building client-facing and independent software products, including) Tj T* ET
+BT 1 0 0 1 42 670.8898 Tm (React applications, REST APIs, relational databases, authentication, integrations and automated testing.) Tj T* ET
+BT 1 0 0 1 42 655.8898 Tm (Background in mobile development and production network infrastructure.) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 628.8898 Tm (TECHNICAL SKILLS) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 606.8898 Tm (Frontend: JavaScript, TypeScript, React, Next.js, React Native, HTML, CSS, Tailwind CSS, Vite.) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 587.8898 Tm (Backend: Node.js, Express, REST APIs, PostgreSQL, SQL, Supabase, MongoDB, RabbitMQ.) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 568.8898 Tm (Engineering: Git, Docker, Linux, Vitest, automated testing, CI/CD, Vercel, Railway.) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 541.8898 Tm (EXPERIENCE) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 519.8898 Tm (Independent Full Stack Developer | Freelance | Jan 2025 - Present) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 500.8898 Tm (-) Tj T* ET
+BT 1 0 0 1 52 500.8898 Tm (Built SaaS products with React/Next.js, TypeScript, Node.js, APIs and database integrations.) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 482.8898 Tm (-) Tj T* ET
+BT 1 0 0 1 52 482.8898 Tm (Delivered a commercial retail management system with Electron, React, Supabase and PostgreSQL,) Tj T* ET
+BT 1 0 0 1 52 467.8898 Tm (including sales, inventory and operational dashboards.) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 449.8898 Tm (-) Tj T* ET
+BT 1 0 0 1 52 449.8898 Tm (Designed an asynchronous event-ingestion pipeline with RabbitMQ, Rust workers and MongoDB batch) Tj T* ET
+BT 1 0 0 1 52 434.8898 Tm (writes.) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 416.8898 Tm (Telecommunications Technician | Canal 5 \(Delco Digital\) | Sep 2023 - Jan 2025) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 397.8898 Tm (-) Tj T* ET
+BT 1 0 0 1 52 397.8898 Tm (Diagnosed and maintained FTTH/HFC network infrastructure, connectivity and provisioning systems.) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 379.8898 Tm (Mobile Developer | Freelance | Mar 2022 - Jan 2023) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 360.8898 Tm (-) Tj T* ET
+BT 1 0 0 1 52 360.8898 Tm (Developed a logistics mobile app using React Native and Expo, integrating GPS tracking, data) Tj T* ET
+BT 1 0 0 1 52 345.8898 Tm (synchronization and billing workflows.) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 319.8898 Tm (SELECTED PROJECTS) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 297.8898 Tm (FezTime | Next.js, React, TypeScript, MongoDB: appointment management, authentication, billing) Tj T* ET
+BT 1 0 0 1 42 282.8898 Tm (integration and webhooks. github.com/francot77/appointment-saas) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 263.8898 Tm (Calistapp | Next.js, Supabase, IndexedDB: offline-first training PWA; project documentation records 143) Tj T* ET
+BT 1 0 0 1 42 248.8898 Tm (passing local automated tests \(Dec 2026\). calistapp-livid.vercel.app) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 229.8898 Tm (Fezlink | React, Node.js, RabbitMQ, Rust, MongoDB: distributed event processing and link analytics.) Tj T* ET
+BT 1 0 0 1 42 214.8898 Tm (fezlink.com) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 187.8898 Tm (EDUCATION AND CERTIFICATIONS) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.08 .11 .15 rg
+BT 1 0 0 1 42 165.8898 Tm (CS50x - Introduction to Computer Science, Harvard University \(2025\); SQL, Boot.dev \(2025\);) Tj T* ET
+BT 1 0 0 1 42 150.8898 Tm (Responsive Web Design, freeCodeCamp \(2024\).) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000524 00000 n 
+0000000592 00000 n 
+0000000887 00000 n 
+0000000946 00000 n 
+trailer
+<<
+/ID 
+[<e20f6e91d39e00ea695aa304a1bd1c16><e20f6e91d39e00ea695aa304a1bd1c16>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
+>>
+startxref
+5799
+%%EOF
