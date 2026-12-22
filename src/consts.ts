@@ -1,11 +1,11 @@
 export const SITE = {
     name: 'Franco Treboux',
     role: 'Full-Stack Developer',
-    location: 'CABA, Argentina',
+    location: 'Entre Ríos, Argentina',
     email: 'francotreboux@gmail.com',
     siteUrl: 'https://francotreboux.vercel.app/',
     description:
-        'Portfolio personal: proyectos, experiencia, habilidades, certificaciones y contacto.',
+        'Full Stack Developer | React, Next.js, TypeScript, Node.js | Desarrollo web, APIs REST y aplicaciones SaaS.',
     social: {
         linkedin: 'https://www.linkedin.com/in/franco-treboux/',
         github: 'https://github.com/francot77',

@@ -32,6 +32,50 @@ export type Project = {
 
 export const projects: Project[] = [
 	{
+		slug: 'feztime',
+		title: 'FezTime',
+		description:
+			'SaaS para gestión de turnos orientado a pequeños y medianos comercios, con foco en automatización operativa y reducción de fricción en reservas.',
+		technologies: [
+			'Next.js',
+			'TypeScript',
+			'React',
+			'Tailwind',
+			'Node.js',
+			'MongoDB'
+		],
+		links: {
+			demo: 'https://feztime.com',
+			repo: 'https://github.com/francot77/appointment-saas'
+		},
+		highlights: [
+			'Sistema de reservas con gestión de disponibilidad en tiempo real',
+			'Panel administrativo para control de agenda y clientes',
+			'Autenticación, integración de pagos con Mercado Pago y webhooks',
+			'Arquitectura preparada para multi-tenant',
+			'Enfoque en experiencia de usuario y conversión'
+		],
+	},
+	{
+		slug: 'calistapp',
+		title: 'Calistapp',
+		description: 'PWA mobile-first para seguimiento de entrenamiento, diseñada para registrar sesiones incluso sin conexión y sincronizarlas con Supabase.',
+		technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'IndexedDB', 'Vitest'],
+		links: { demo: 'https://calistapp-livid.vercel.app' },
+		highlights: [
+			'Persistencia offline-first con IndexedDB y sincronización con reintentos',
+			'Edición atómica local de sesiones y rutinas, sin alterar el historial',
+			'143 pruebas automatizadas locales aprobadas según la verificación del proyecto (diciembre de 2026)'
+		],
+		caseStudy: {
+			problem: 'Registrar entrenamientos de forma fiable incluso cuando la conexión a internet es inestable.',
+			architecture: 'Next.js App Router con TypeScript estricto, Dexie sobre IndexedDB, Serwist y Supabase.',
+			decisions: ['Guardar cada edición y su operación pendiente en una transacción local.', 'Mantener el historial de sesiones separado de la rutina editable.', 'Recuperar operaciones fallidas sin perder datos del usuario.'],
+			validation: 'La documentación de verificación registra 143 pruebas locales aprobadas, typecheck, lint, build y recorridos móviles simulados. No equivale a pruebas físicas en Android o iOS.',
+			outcome: 'Aplicación publicada con modo local y soporte de instalación como PWA.'
+		}
+	},
+	{
 		slug: 'fezlink',
 		title: 'Fezlink',
 		description:
@@ -72,27 +116,12 @@ export const projects: Project[] = [
 			}
 	},
 	{
-		slug: 'feztime',
-		title: 'FezTime',
-		description:
-			'SaaS para gestión de turnos orientado a pequeños y medianos comercios, con foco en automatización operativa y reducción de fricción en reservas.',
-		technologies: [
-			'Next.js',
-			'TypeScript',
-			'React',
-			'Tailwind',
-			'Node.js',
-			'MongoDB'
-		],
-		links: {
-			demo: 'https://feztime.com'
-		},
-		highlights: [
-			'Sistema de reservas con gestión de disponibilidad en tiempo real',
-			'Panel administrativo para control de agenda y clientes',
-			'Arquitectura preparada para multi-tenant',
-			'Enfoque en experiencia de usuario y conversión'
-		],
+		slug: 'platter',
+		title: 'Platter',
+		description: 'Reproductor musical de escritorio para bibliotecas locales con visualización de frecuencias y animaciones.',
+		technologies: ['Electron', 'React', 'TypeScript', 'Zustand', 'Vite'],
+		links: { repo: 'https://github.com/francot77/Platter' },
+		highlights: ['Componentes React, hooks y estado de reproducción con Zustand', 'Comunicación IPC mediante preload y protocolos de audio propios', 'Biblioteca persistente, visualizador y empaquetado multiplataforma']
 	},
 	{
 		slug: 'formulawheelbridge',
