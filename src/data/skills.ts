@@ -6,15 +6,15 @@ export type SkillGroup = {
 export const skillGroups: SkillGroup[] = [
 	{
 		title: 'Frontend',
-		items: ['React', 'TypeScript', 'CSS', 'JavaScript', 'HTML5', 'Flutter', 'React Native'],
+		items: ['React', 'TypeScript', 'Next.js', 'CSS', 'JavaScript', 'HTML5', 'Tailwind CSS', 'Flutter', 'React Native'],
 	},
 	{
 		title: 'Backend / Infra',
-		items: ['Node.js', 'Next.js', 'SQL', 'MongoDB', 'Supabase', 'RabbitMQ'],
+		items: ['Node.js', 'REST APIs', 'SQL', 'PostgreSQL', 'MongoDB', 'Supabase', 'RabbitMQ'],
 	},
 	{
 		title: 'Tooling',
-		items: ['Git', 'CI/CD', 'Testing'],
+		items: ['Git', 'CI/CD', 'Vitest', 'Testing', 'Docker', 'Linux'],
 	},
 	{
 		title: 'Systems / Embedded',
