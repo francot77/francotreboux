@@ -17,8 +17,9 @@ export const experience: ExperienceItem[] = [
 		end: 'Actualidad',
 		location: 'Remoto',
 		summary:
-			'Diseño y desarrollo de SaaS propios con arquitectura distribuida y orientada a eventos.',
+			'Desarrollo de productos SaaS propios y aplicaciones de gestión comercial.',
 		highlights: [
+			'Entrega de un sistema de gestión comercial con Electron, React, Supabase y PostgreSQL para ventas y control de stock.',
 			'Diseño de arquitectura event-driven utilizando RabbitMQ y workers en Rust para procesamiento asincrónico y desacoplado.',
 			'Implementación de sistema de tracking de eventos con batching en memoria y bulk writes en MongoDB.',
 			'Desarrollo de API en Node.js con separación clara de responsabilidades y procesamiento en background.',
