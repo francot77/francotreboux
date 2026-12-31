@@ -136,7 +136,7 @@ export function localizeProjects(locale: Locale, records: readonly Project[]): P
 const experienceTranslations = [
 	{ summary: 'Development of independent SaaS products and business applications.', highlights: ['Delivered a retail management system using Electron, React, Supabase and PostgreSQL, covering sales and inventory workflows.', 'Designed event-driven architecture using RabbitMQ and Rust workers for asynchronous, decoupled processing.', 'Implemented event tracking with in-memory batching and MongoDB bulk writes.', 'Developed a Node.js API with clear separation of responsibilities and background processing.', 'Built an SEO-optimized public frontend with Next.js on Vercel and a React SPA dashboard.'] },
 	{ role: 'Telecommunications Technician', summary: 'Maintenance and diagnosis of FTTH and HFC network infrastructure in production environments.', highlights: ['Resolved incidents in fiber-optic (FTTH) and coaxial (HFC) networks.', 'Diagnosed and maintained network infrastructure preventively and correctively.', 'Worked with provisioning systems and connectivity monitoring.'] },
-	{ summary: 'Development of a mobile application for a logistics company focused on geolocation and data synchronization.', highlights: ['Implemented real-time GPS tracking.', 'Synchronized data between the mobile app and backend.', 'Integrated billing and operational management systems.'] },
+	{ summary: 'Development of a mobile application for a logistics company focused on geolocation and data synchronization.', highlights: ['Implemented real-time GPS tracking.', 'Synchronized data between the mobile app and backend.'] },
 ] as const;
 
 export function localizeExperience(locale: Locale, records: readonly ExperienceItem[]): ExperienceItem[] {

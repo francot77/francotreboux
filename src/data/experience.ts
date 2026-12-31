@@ -66,7 +66,6 @@ export const experience: ExperienceItem[] = [
 		highlights: [
 			'Implementación de sistema de tracking GPS en tiempo real.',
 			'Sincronización de datos entre app móvil y backend.',
-			'Integración de sistema de facturación y gestión operativa.',
 			'Optimización de rendimiento y experiencia de usuario en React Native.',
 		],
 		technologies: ['JavaScript', 'React Native', 'Expo'],
