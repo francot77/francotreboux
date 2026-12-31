@@ -24,7 +24,6 @@ export const experience: ExperienceItem[] = [
 			'Implementación de sistema de tracking de eventos con batching en memoria y bulk writes en MongoDB.',
 			'Desarrollo de API en Node.js con separación clara de responsabilidades y procesamiento en background.',
 			'Frontend público optimizado para SEO con Next.js en Vercel y dashboard SPA en React (Vite).',
-			'Automatización de facturación y procesamiento de datos orientado a escalabilidad.',
 		],
 		technologies: [
 			'TypeScript',
