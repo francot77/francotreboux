@@ -21,6 +21,7 @@ type Props = { locale: Locale };
 const { locale } = Astro.props;
 const english = locale === 'en';
 const copy = getCopy(locale);
+const featuredProjects = projects.filter((project) => ['feztime', 'calistapp', 'fezlink'].includes(project.slug));
 const localizedCertifications = localizeCertifications(locale, certifications);
 const localizedSkills = localizeSkills(locale, skillGroups);
 const text = english ? {
@@ -74,13 +75,13 @@ const text = english ? {
 	</div>
 </section>
 
-<Section title={english ? 'Commercial software delivered' : 'Software comercial entregado'} subtitle={english ? 'A business management application delivered to a retailer.' : 'Aplicación de gestión entregada a un comercio.'} id="producto-comercial">
-	{soldProducts.map((product) => <SoldProductCard product={product} locale={locale} />)}
+<Section title={copy.nav.projects} subtitle={text.projectsSubtitle} id="proyectos">
+	<div class="grid projects">{featuredProjects.map((project) => <ProjectCard project={project} locale={locale} />)}</div>
+	<div class="more"><a class="button secondary" href={equivalentUrl('projects', locale)}>{text.seeAllProjects}</a></div>
 </Section>
 
-<Section title={copy.nav.projects} subtitle={text.projectsSubtitle} id="proyectos">
-	<div class="grid projects">{projects.slice(0, 4).map((project) => <ProjectCard project={project} locale={locale} />)}</div>
-	<div class="more"><a class="button secondary" href={equivalentUrl('projects', locale)}>{text.seeAllProjects}</a></div>
+<Section title={english ? 'Commercial software delivered' : 'Software comercial entregado'} subtitle={english ? 'A business management application delivered to a retailer.' : 'Aplicación de gestión entregada a un comercio.'} id="producto-comercial">
+	{soldProducts.map((product) => <SoldProductCard product={product} locale={locale} />)}
 </Section>
 
 <Section title={copy.nav.experience} subtitle={text.experienceSubtitle} id="experiencia">
@@ -129,5 +130,5 @@ const text = english ? {
 	.contact { padding: 18px; display: grid; gap: 18px; } .h3 { margin: 0; font-size: 18px; letter-spacing: -0.2px; }
 	.copy, .quick { display: grid; gap: 12px; align-content: start; } .copy p, .quick p { margin: 0; }
 	.email { font-weight: 800; letter-spacing: -0.2px; overflow-wrap: anywhere; }
-	@media (min-width: 940px) { .hero { padding: 76px 0 18px; } .inner { grid-template-columns: 1.25fr 0.75fr; align-items: center; } .media { justify-items: end; } .title { font-size: 56px; } .projects { grid-template-columns: repeat(2, 1fr); } .certs { grid-template-columns: repeat(2, 1fr); } .about { grid-template-columns: 1fr 1fr; align-items: start; } .about-grid { grid-template-columns: 1fr 0.7fr; align-items: start; } .contact { grid-template-columns: 1.3fr 0.7fr; align-items: start; } }
+	@media (min-width: 940px) { .hero { padding: 76px 0 18px; } .inner { grid-template-columns: 1.25fr 0.75fr; align-items: center; } .media { justify-items: end; } .title { font-size: 56px; } .projects { grid-template-columns: repeat(3, minmax(0, 1fr)); } .certs { grid-template-columns: repeat(2, 1fr); } .about { grid-template-columns: 1fr 1fr; align-items: start; } .about-grid { grid-template-columns: 1fr 0.7fr; align-items: start; } .contact { grid-template-columns: 1.3fr 0.7fr; align-items: start; } }
 </style>

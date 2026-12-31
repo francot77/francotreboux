@@ -102,10 +102,11 @@ describe('portfolio localization contract', () => {
 
 	it('keeps the home section structure shared across locales', () => {
 		const home = readFileSync(join(process.cwd(), 'src/components/HomePage.astro'), 'utf8');
-		for (const id of ['proyectos', 'experiencia', 'acerca', 'como-trabajo', 'certificaciones', 'contacto']) {
+		for (const id of ['proyectos', 'producto-comercial', 'experiencia', 'acerca', 'como-trabajo', 'certificaciones', 'contacto']) {
 			expect(home).toContain(`id="${id}"`);
 		}
-		expect(home).toContain('projects.slice(0, 2).map');
+		expect(home).toContain('featuredProjects.map');
+		expect(home.indexOf('id="proyectos"')).toBeLessThan(home.indexOf('id="producto-comercial"'));
 		expect(home).toContain('ProjectCard project={project} locale={locale}');
 		expect(home).toContain('GitHubProfileCard locale={locale}');
 	});
@@ -135,6 +136,8 @@ describe('portfolio localization contract', () => {
 		expect(sharedView).toContain('id="proyectos"');
 		expect(sharedView).toContain('class="grid list"');
 		expect(sharedView).toContain('class="grid sold-list"');
+		expect(sharedView).toContain('id="productos-comerciales"');
+		expect(sharedView.indexOf('id="proyectos"')).toBeLessThan(sharedView.indexOf('id="productos-comerciales"'));
 		expect(sharedView).toContain('id="experiencia"');
 		expect(sharedView).toContain('id="acerca"');
 		expect(sharedView).toContain('id="certificaciones"');
@@ -157,5 +160,10 @@ describe('portfolio localization contract', () => {
 		});
 
 		expect(structure(english)).toEqual(structure(spanish));
+		expect(structure(spanish).sections.indexOf('proyectos')).toBeLessThan(structure(spanish).sections.indexOf('producto-comercial'));
+		for (const fragment of [spanish, english]) {
+			const featuredTitles = Array.from(fragment.querySelectorAll('#proyectos .project h3')).map((title) => title.textContent?.trim());
+			expect(featuredTitles).toEqual(['FezTime', 'Calistapp', 'Fezlink']);
+		}
 	});
 });
